@@ -1,0 +1,8 @@
+{
+  "name": "DRAA-AI",
+  "description": "درع الذكاء الاصطناعي لكشف الاحتيال والتصيد الإلكتروني والروابط المشبوهة وإيصالات الدفع المزورة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
